@@ -1,0 +1,17 @@
+<?php
+// db.php
+$servername = "127.0.0.1";
+$username = "root";
+$password = "is465test";
+$dbname = "LeeInnDB";
+
+// Create connection
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+// Check connection
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+if ($conn->connect_error)
+    die("Connection failed: " . $conn->connect_error);
+?>
